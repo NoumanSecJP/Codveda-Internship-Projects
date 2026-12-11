@@ -37,3 +37,5 @@ while True:
         print(f"Your number was {number} !")
         exit()    
 
+print("Thanks for playing the game")
+
